@@ -1,1 +1,0 @@
-# deutsch-scanner-v3-340667

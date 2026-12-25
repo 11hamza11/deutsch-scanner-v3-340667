@@ -1,0 +1,2 @@
+-keep class com.cortex.deutschscanner.** { *; }
+-dontwarn com.google.mlkit.**
